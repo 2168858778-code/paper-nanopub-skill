@@ -1,0 +1,439 @@
+{
+ "schema": "nanop-assertions/1.0",
+ "source": {
+  "title": "Thermal Drift Compensation in Piezoresistive Cantilever Calibration",
+  "authors": [
+   "M. Fixture",
+   "A. Sample"
+  ],
+  "year": 2026,
+  "identifier": "10.0000/fixture.thermal-drift.2026",
+  "version": "v1"
+ },
+ "assertions": [
+  {
+   "id": "a01",
+   "text": "Thermal drift is the dominant systematic error in piezoresistive cantilever calibration",
+   "subject": "thermal drift",
+   "relation": "causes",
+   "object": "the dominant systematic error in piezoresistive cantilever calibration",
+   "qualifiers": [],
+   "numbers": [
+    ""
+   ],
+   "evidence": {
+    "quote": "Thermal drift is the dominant systematic error in piezoresistive cantilever calibration.",
+    "unit_id": "u0003",
+    "page": 1,
+    "block_id": "b5",
+    "section": "Abstract"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a02",
+   "text": "Across 12 samples measured over 30 days, the drift coefficient does not exceed 0.8 %/K between 280 K and 340 K",
+   "subject": "the drift coefficient",
+   "relation": "limited_to",
+   "object": "0.8 %/K between 280 K and 340 K",
+   "qualifiers": [
+    "between 280 K and 340 K"
+   ],
+   "numbers": [],
+   "evidence": {
+    "quote": "Across 12 samples measured over 30 days, the drift coefficient does not exceed 0.8 %/K between 280 K and 340 K.",
+    "unit_id": "u0005",
+    "page": 1,
+    "block_id": "b7",
+    "section": "Abstract"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a03",
+   "text": "The residual after two-point correction reaches 3.2 mV at 298 K",
+   "subject": "the residual after two-point correction",
+   "relation": "reports_value",
+   "object": "3.2 mV at 298 K",
+   "qualifiers": [
+    "at 298 K"
+   ],
+   "numbers": [
+    "3.2",
+    "298"
+   ],
+   "evidence": {
+    "quote": "The residual after two-point correction reaches 3.2 mV at 298 K.",
+    "unit_id": "u0006",
+    "page": 1,
+    "block_id": "b8",
+    "section": "Abstract"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a04",
+   "text": "The bridge output of a piezoresistive cantilever tracks both the applied stress and the enclosure temperature",
+   "subject": "the bridge output",
+   "relation": "correlates_with",
+   "object": "the applied stress and the enclosure temperature",
+   "qualifiers": [],
+   "numbers": [],
+   "evidence": {
+    "quote": "The bridge output of a piezoresistive cantilever tracks both the applied stress and the enclosure temperature.",
+    "unit_id": "u0008",
+    "page": 1,
+    "block_id": "b10",
+    "section": "1 Introduction"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a05",
+   "text": "A calibration performed at one temperature is therefore biased at another",
+   "subject": "a calibration performed at one temperature",
+   "relation": "causes",
+   "object": "a bias at another temperature",
+   "qualifiers": [],
+   "numbers": [],
+   "evidence": {
+    "quote": "A calibration performed at one temperature is therefore biased at another.",
+    "unit_id": "u0009",
+    "page": 1,
+    "block_id": "b11",
+    "section": "1 Introduction"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a06",
+   "text": "Prior work assumes a stabilised enclosure, which is expensive and slow",
+   "subject": "prior work",
+   "relation": "requires",
+   "object": "a stabilised enclosure",
+   "qualifiers": [],
+   "numbers": [],
+   "evidence": {
+    "quote": "Prior work assumes a stabilised enclosure, which is expensive and slow.",
+    "unit_id": "u0010",
+    "page": 1,
+    "block_id": "b12",
+    "section": "1 Introduction"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a07",
+   "text": "Two-point correction is attractive because it needs only the endpoints of a temperature ramp",
+   "subject": "two-point correction",
+   "relation": "requires",
+   "object": "only the endpoints of a temperature ramp",
+   "qualifiers": [],
+   "numbers": [],
+   "evidence": {
+    "quote": "Two-point correction is attractive because it needs only the endpoints of a temperature ramp.",
+    "unit_id": "u0011",
+    "page": 1,
+    "block_id": "b13",
+    "section": "1 Introduction"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a08",
+   "text": "We measured the bridge output of three cantilevers while the enclosure temperature was ramped from 280 K to 340 K at 0.5 K/min",
+   "subject": "the bridge output of three cantilevers",
+   "relation": "measures",
+   "object": "a temperature ramp from 280 K to 340 K at 0.5 K/min",
+   "qualifiers": [
+    "from 280 K to 340 K",
+    "at 0.5 K/min"
+   ],
+   "numbers": [
+    "280",
+    "340",
+    "0.5"
+   ],
+   "evidence": {
+    "quote": "We measured the bridge output of three cantilevers while the enclosure temperature was ramped from 280 K to 340 K at 0.5 K/min.",
+    "unit_id": "u0013",
+    "page": 1,
+    "block_id": "b15",
+    "section": "2 Method"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a09",
+   "text": "Each sample was recorded after a 20 min settling period",
+   "subject": "each sample",
+   "relation": "measures",
+   "object": "a 20 min settling period before recording",
+   "qualifiers": [
+    "after a 20 min settling period"
+   ],
+   "numbers": [
+    "20"
+   ],
+   "evidence": {
+    "quote": "Each sample was recorded after a 20 min settling period.",
+    "unit_id": "u0014",
+    "page": 1,
+    "block_id": "b16",
+    "section": "2 Method"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a10",
+   "text": "The drift coefficient was obtained from a first-order fit of output against temperature",
+   "subject": "the drift coefficient",
+   "relation": "measures",
+   "object": "a first-order fit of output against temperature",
+   "qualifiers": [],
+   "numbers": [],
+   "evidence": {
+    "quote": "The drift coefficient was obtained from a first-order fit of output against temperature.",
+    "unit_id": "u0015",
+    "page": 1,
+    "block_id": "b17",
+    "section": "2 Method"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a11",
+   "text": "A two-point correction was applied at the endpoints of the ramp",
+   "subject": "a two-point correction",
+   "relation": "measures",
+   "object": "the endpoints of the ramp",
+   "qualifiers": [],
+   "numbers": [],
+   "evidence": {
+    "quote": "A two-point correction was applied at the endpoints of the ramp.",
+    "unit_id": "u0016",
+    "page": 1,
+    "block_id": "b18",
+    "section": "2 Method"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a12",
+   "text": "The drift coefficient does not exceed 0.8 %/K in the tested range",
+   "subject": "the drift coefficient",
+   "relation": "limited_to",
+   "object": "0.8 %/K in the tested range",
+   "qualifiers": [
+    "in the tested range"
+   ],
+   "numbers": [
+    "0.8"
+   ],
+   "evidence": {
+    "quote": "The drift coefficient does not exceed 0.8 %/K in the tested range.",
+    "unit_id": "u0018",
+    "page": 1,
+    "block_id": "b20",
+    "section": "3 Results"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a13",
+   "text": "The residual after correction reaches 3.2 mV at 298 K",
+   "subject": "the residual after correction",
+   "relation": "reports_value",
+   "object": "3.2 mV at 298 K",
+   "qualifiers": [
+    "at 298 K"
+   ],
+   "numbers": [
+    "3.2",
+    "298"
+   ],
+   "evidence": {
+    "quote": "The residual after correction reaches 3.2 mV at 298 K.",
+    "unit_id": "u0019",
+    "page": 1,
+    "block_id": "b21",
+    "section": "3 Results"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a14",
+   "text": "The correction is stable only when the temperature ramp is monotonic",
+   "subject": "the correction",
+   "relation": "requires",
+   "object": "a monotonic temperature ramp",
+   "qualifiers": [
+    "only when the temperature ramp is monotonic"
+   ],
+   "numbers": [],
+   "evidence": {
+    "quote": "The correction is stable only when the temperature ramp is monotonic.",
+    "unit_id": "u0020",
+    "page": 1,
+    "block_id": "b22",
+    "section": "3 Results"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a15",
+   "text": "When the ramp reverses, the residual increases by a factor of two",
+   "subject": "the residual",
+   "relation": "increases",
+   "object": "by a factor of two when the ramp reverses",
+   "qualifiers": [
+    "when the ramp reverses"
+   ],
+   "numbers": [],
+   "evidence": {
+    "quote": "When the ramp reverses, the residual increases by a factor of two.",
+    "unit_id": "u0021",
+    "page": 1,
+    "block_id": "b23",
+    "section": "3 Results"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a16",
+   "text": "The two-point method outperforms single-point calibration on 11 of the 12 samples",
+   "subject": "the two-point method",
+   "relation": "outperforms",
+   "object": "single-point calibration on 11 of the 12 samples",
+   "qualifiers": [
+    "on 11 of the 12 samples"
+   ],
+   "numbers": [
+    "11",
+    "12"
+   ],
+   "evidence": {
+    "quote": "The two-point method outperforms single-point calibration on 11 of the 12 samples.",
+    "unit_id": "u0022",
+    "page": 1,
+    "block_id": "b24",
+    "section": "3 Results"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a17",
+   "text": "The difference between devices stays below 4 %",
+   "subject": "the difference between devices",
+   "relation": "limited_to",
+   "object": "below 4 %",
+   "qualifiers": [],
+   "numbers": [
+    "4"
+   ],
+   "evidence": {
+    "quote": "The difference between devices stays below 4 %.",
+    "unit_id": "u0023",
+    "page": 1,
+    "block_id": "b25",
+    "section": "3 Results"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a18",
+   "text": "Hysteresis accounts for the residual increase under a cyclic profile",
+   "subject": "hysteresis",
+   "relation": "causes",
+   "object": "the residual increase under a cyclic profile",
+   "qualifiers": [
+    "under a cyclic profile"
+   ],
+   "numbers": [],
+   "evidence": {
+    "quote": "Hysteresis accounts for the residual increase under a cyclic profile.",
+    "unit_id": "u0024",
+    "page": 1,
+    "block_id": "b26",
+    "section": "3 Results"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a19",
+   "text": "The model does not capture hysteresis",
+   "subject": "the model",
+   "relation": "does_not_apply_to",
+   "object": "hysteresis",
+   "qualifiers": [],
+   "numbers": [],
+   "evidence": {
+    "quote": "The model does not capture hysteresis.",
+    "unit_id": "u0027",
+    "page": 1,
+    "block_id": "b29",
+    "section": "4 Conclusion"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  },
+  {
+   "id": "a20",
+   "text": "The method therefore cannot be extrapolated to a cyclic temperature profile",
+   "subject": "the method",
+   "relation": "does_not_apply_to",
+   "object": "a cyclic temperature profile",
+   "qualifiers": [
+    "to a cyclic temperature profile"
+   ],
+   "numbers": [],
+   "evidence": {
+    "quote": "The method therefore cannot be extrapolated to a cyclic temperature profile.",
+    "unit_id": "u0028",
+    "page": 1,
+    "block_id": "b30",
+    "section": "4 Conclusion"
+   },
+   "confidence_basis": "direct: the sentence states it",
+   "status": "curated",
+   "flags": []
+  }
+ ]
+}
